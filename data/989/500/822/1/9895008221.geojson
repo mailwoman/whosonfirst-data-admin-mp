@@ -1,0 +1,81 @@
+{
+  "id": 9895008221,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.2333284215571,14.165006655887913,145.2333284215571,14.165006655887913",
+    "geom:latitude":14.165007,
+    "geom:longitude":145.233328,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1945669: name \"Sinapalo\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1945669"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1945669: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1945669"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1945669: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1945669"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674797 (Rota).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674797 (Rota), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Sinapalo"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674797,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1945669
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"a4865f674d40020c7de965b34cf149a0",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008221,
+            "region_id":85674797
+        }
+    ],
+    "wof:id":9895008221,
+    "wof:lastmodified":1794684277,
+    "wof:name":"Sinapalo",
+    "wof:parent_id":85674797,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.2333284215571,
+    14.165006655887913,
+    145.2333284215571,
+    14.165006655887913
+],
+  "geometry": {"coordinates":[145.2333284215571,14.165006655887913],"type":"Point"}
+}

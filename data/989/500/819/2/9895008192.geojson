@@ -1,0 +1,81 @@
+{
+  "id": 9895008192,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.77082841705308,18.161116494839185,145.77082841705308,18.161116494839185",
+    "geom:latitude":18.161116,
+    "geom:longitude":145.770828,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390505: name \"Marasu\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390505"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390505: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390505"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390505: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390505"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674809 (Northern Islands).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674809 (Northern Islands), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Marasu"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674809,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1390505
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"f9c311d9cb11c5d8e9d3022623e2d1f2",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008192,
+            "region_id":85674809
+        }
+    ],
+    "wof:id":9895008192,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Marasu",
+    "wof:parent_id":85674809,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.77082841705308,
+    18.161116494839185,
+    145.77082841705308,
+    18.161116494839185
+],
+  "geometry": {"coordinates":[145.77082841705308,18.161116494839185],"type":"Point"}
+}

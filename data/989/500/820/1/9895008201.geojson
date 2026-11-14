@@ -1,0 +1,81 @@
+{
+  "id": 9895008201,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.71277282809962,15.175561922982046,145.71277282809962,15.175561922982046",
+    "geom:latitude":15.175562,
+    "geom:longitude":145.712773,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393408: name \"Chalan Pupulu\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393408"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393408: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393408"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393408: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393408"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674803 (Saipan).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674803 (Saipan), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Chalan Pupulu"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674803,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1393408
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"c61aff571be10861e3d4e9bcafe6e88c",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008201,
+            "region_id":85674803
+        }
+    ],
+    "wof:id":9895008201,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Chalan Pupulu",
+    "wof:parent_id":85674803,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.71277282809962,
+    15.175561922982046,
+    145.71277282809962,
+    15.175561922982046
+],
+  "geometry": {"coordinates":[145.71277282809962,15.175561922982046],"type":"Point"}
+}

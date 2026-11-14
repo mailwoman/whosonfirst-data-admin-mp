@@ -1,0 +1,81 @@
+{
+  "id": 9895008193,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.7099950279337,15.16167302735273,145.7099950279337,15.16167302735273",
+    "geom:latitude":15.161673,
+    "geom:longitude":145.709995,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390540: name \"Oleai\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390540"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390540: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390540"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390540: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390540"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674803 (Saipan).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674803 (Saipan), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Oleai"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674803,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1390540
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"a3b5acfc4bf1c5d1acb8f024588e2c70",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008193,
+            "region_id":85674803
+        }
+    ],
+    "wof:id":9895008193,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Oleai",
+    "wof:parent_id":85674803,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.7099950279337,
+    15.16167302735273,
+    145.7099950279337,
+    15.16167302735273
+],
+  "geometry": {"coordinates":[145.7099950279337,15.16167302735273],"type":"Point"}
+}

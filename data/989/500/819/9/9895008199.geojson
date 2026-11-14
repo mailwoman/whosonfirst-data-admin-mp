@@ -1,0 +1,81 @@
+{
+  "id": 9895008199,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.75249501932143,15.241117401212884,145.75249501932143,15.241117401212884",
+    "geom:latitude":15.241117,
+    "geom:longitude":145.752495,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390625: name \"Tanapag\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390625"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390625: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390625"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390625: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390625"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674803 (Saipan).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674803 (Saipan), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Tanapag"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674803,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1390625
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"69a0c1d0d6baf909a866f99206a4f4ec",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008199,
+            "region_id":85674803
+        }
+    ],
+    "wof:id":9895008199,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Tanapag",
+    "wof:parent_id":85674803,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.75249501932143,
+    15.241117401212884,
+    145.75249501932143,
+    15.241117401212884
+],
+  "geometry": {"coordinates":[145.75249501932143,15.241117401212884],"type":"Point"}
+}

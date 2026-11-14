@@ -1,0 +1,81 @@
+{
+  "id": 9895008189,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.22443952354877,14.165284455708589,145.22443952354877,14.165284455708589",
+    "geom:latitude":14.165284,
+    "geom:longitude":145.22444,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390410: name \"Ginalangan\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390410"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390410: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390410"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390410: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390410"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674797 (Rota).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674797 (Rota), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Ginalangan"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674797,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1390410
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"b2f2844a4550a2dea5980171c60ad279",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008189,
+            "region_id":85674797
+        }
+    ],
+    "wof:id":9895008189,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Ginalangan",
+    "wof:parent_id":85674797,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.22443952354877,
+    14.165284455708589,
+    145.22443952354877,
+    14.165284455708589
+],
+  "geometry": {"coordinates":[145.22443952354877,14.165284455708589],"type":"Point"}
+}

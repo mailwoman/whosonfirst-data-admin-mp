@@ -1,0 +1,81 @@
+{
+  "id": 9895008200,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.6972172305339,15.137228535166905,145.6972172305339,15.137228535166905",
+    "geom:latitude":15.137229,
+    "geom:longitude":145.697217,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393407: name \"Chalan Pi'ao\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393407"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393407: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393407"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393407: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393407"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674803 (Saipan).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674803 (Saipan), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Chalan Pi'ao"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674803,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1393407
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"d77d196e936a2bbfd9a606fa691b5481",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008200,
+            "region_id":85674803
+        }
+    ],
+    "wof:id":9895008200,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Chalan Pi'ao",
+    "wof:parent_id":85674803,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.6972172305339,
+    15.137228535166905,
+    145.6972172305339,
+    15.137228535166905
+],
+  "geometry": {"coordinates":[145.6972172305339,15.137228535166905],"type":"Point"}
+}

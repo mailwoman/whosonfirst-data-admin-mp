@@ -1,0 +1,81 @@
+{
+  "id": 9895008202,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.628606143243,14.963339691978812,145.628606143243,14.963339691978812",
+    "geom:latitude":14.96334,
+    "geom:longitude":145.628606,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393455: name \"Puetto\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393455"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393455: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393455"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1393455: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1393455"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674801 (Tinian).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674801 (Tinian), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Puetto"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674801,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1393455
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"84e122fc649a0eb87ae9107493dc25a4",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008202,
+            "region_id":85674801
+        }
+    ],
+    "wof:id":9895008202,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Puetto",
+    "wof:parent_id":85674801,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.628606143243,
+    14.963339691978812,
+    145.628606143243,
+    14.963339691978812
+],
+  "geometry": {"coordinates":[145.628606143243,14.963339691978812],"type":"Point"}
+}

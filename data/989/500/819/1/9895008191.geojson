@@ -1,0 +1,81 @@
+{
+  "id": 9895008191,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"145.71499502744888,15.170284124694563,145.71499502744888,15.170284124694563",
+    "geom:latitude":15.170284,
+    "geom:longitude":145.714995,
+    "iso:country":"MP",
+    "mailwoman:sources":[
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390471: name \"Chalan Laolao\"",
+            "property":"wof:name",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390471"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390471: primary point",
+            "property":"geometry",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390471"
+        },
+        {
+            "citation":"U.S. Geological Survey, Geographic Names Information System, populated place 1390471: feature id",
+            "property":"wof:concordances",
+            "url":"https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/1390471"
+        },
+        {
+            "citation":"The GNIS point lies inside the boundary of WOF region 85674803 (Saipan).",
+            "property":"wof:placetype"
+        },
+        {
+            "citation":"The hierarchy of WOF region 85674803 (Saipan), which contains the GNIS point.",
+            "property":"wof:hierarchy"
+        }
+    ],
+    "name:eng_x_preferred":[
+        "Chalan Laolao"
+    ],
+    "src:geom":"gnis",
+    "wof:belongsto":[
+        85632421,
+        85674803,
+        102191583,
+        136253057
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gnis:id":1390471
+    },
+    "wof:country":"MP",
+    "wof:geomhash":"1aa6c495b9db9dbb7866dd36beb9bd67",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191583,
+            "country_id":-1,
+            "dependency_id":85632421,
+            "empire_id":136253057,
+            "locality_id":9895008191,
+            "region_id":85674803
+        }
+    ],
+    "wof:id":9895008191,
+    "wof:lastmodified":1794684276,
+    "wof:name":"Chalan Laolao",
+    "wof:parent_id":85674803,
+    "wof:placetype":"locality",
+    "wof:repo":"whosonfirst-data-admin-mp",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    145.71499502744888,
+    15.170284124694563,
+    145.71499502744888,
+    15.170284124694563
+],
+  "geometry": {"coordinates":[145.71499502744888,15.170284124694563],"type":"Point"}
+}
