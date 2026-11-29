@@ -9,7 +9,19 @@
     "geom:bbox":"145.71382,15.18078,145.71382,15.18078",
     "geom:latitude":15.18078,
     "geom:longitude":145.71382,
+    "gn:admin1_code":"110",
+    "gn:asciiname":"Chalan Laulau Village",
+    "gn:country_code":"MP",
+    "gn:dem":53,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645573,
+    "gn:latitude":15.18078,
+    "gn:longitude":145.71382,
+    "gn:modification_date":"2026-06-05",
+    "gn:name":"Chalan Laulau Village",
     "gn:population":1087,
+    "gn:timezone":"Pacific/Saipan",
     "iso:country":"MP",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674803 (Saipan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645573"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895042411,
-    "wof:lastmodified":1795735237,
+    "wof:lastmodified":1795932910,
     "wof:name":"Chalan Laulau Village",
     "wof:parent_id":85674803,
     "wof:placetype":"locality",

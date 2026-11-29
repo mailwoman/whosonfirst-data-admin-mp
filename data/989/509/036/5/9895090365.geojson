@@ -9,6 +9,18 @@
     "geom:bbox":"145.77743,16.70462,145.77743,16.70462",
     "geom:latitude":16.70462,
     "geom:longitude":145.77743,
+    "gn:admin1_code":"085",
+    "gn:asciiname":"Sarigan",
+    "gn:country_code":"MP",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645579,
+    "gn:latitude":16.70462,
+    "gn:longitude":145.77743,
+    "gn:modification_date":"2026-06-05",
+    "gn:name":"Sarigan",
+    "gn:timezone":"Pacific/Saipan",
     "iso:country":"MP",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85674809 (Northern Islands), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645579"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895090365,
-    "wof:lastmodified":1795746182,
+    "wof:lastmodified":1795932910,
     "wof:name":"Sarigan",
     "wof:parent_id":85674809,
     "wof:placetype":"locality",
