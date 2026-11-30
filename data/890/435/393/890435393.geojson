@@ -15,6 +15,12 @@
     "iso:country":"MP",
     "lbl:max_zoom":14.0,
     "lbl:min_zoom":10.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890435393 name=TEARAWAY WW2 language=und privateuse=variant: \"A Second World War operational codename, not a name anyone uses for the place.\"",
+            "property":"name:und_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:is_funky":1,
@@ -52,9 +58,6 @@
     "name:swe_x_preferred":[
         "Saipan"
     ],
-    "name:und_x_variant":[
-        "TEARAWAY WW2"
-    ],
     "name:zho_x_preferred":[
         "\u585e\u73ed\u5c9b"
     ],
@@ -89,7 +92,7 @@
         }
     ],
     "wof:id":890435393,
-    "wof:lastmodified":1566611811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saipan Island",
     "wof:parent_id":85674803,
     "wof:placetype":"locality",
